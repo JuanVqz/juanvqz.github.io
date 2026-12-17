@@ -26,7 +26,7 @@ contributor to [next_rails](https://github.com/fastruby/next_rails) and
 [RailsBump](https://github.com/railsbump/app), and maintainer of the Spanish locale of
 [MDN Web Docs](https://github.com/mdn/translated-content).
 
-**Get in touch:** [hello@juanvasquez.dev](mailto:hello@juanvasquez.dev?subject=Rails%20work&body=Hi%20Juan%2C%0A%0AI%20came%20across%20your%20site%20and%20wanted%20to%20reach%20out%20about%0A%0A) ·
+**Get in touch:** [contact@juanvasquez.dev](mailto:contact@juanvasquez.dev?subject=Rails%20work&body=Hi%20Juan%2C%0A%0AI%20came%20across%20your%20site%20and%20wanted%20to%20reach%20out%20about%0A%0A) ·
 [GitHub](https://github.com/JuanVqz) · [LinkedIn](https://linkedin.com/in/juanvqz)
 
 <object data="/assets/juan-vasquez-resume.pdf" type="application/pdf" width="100%" height="900">

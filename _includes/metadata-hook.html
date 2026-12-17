@@ -1,0 +1,46 @@
+<!--
+  Overrides the theme's empty placeholder, which head.html includes at the end of <head>.
+
+  Person JSON-LD on the pages that describe Juan, so agents and search engines can read who
+  runs the site. jekyll-seo-tag already emits WebSite / BlogPosting; this adds the identity.
+  The address is city level on purpose: no street address is published.
+-->
+{%- if page.layout == 'home' or page.url == '/about/' or page.url == '/contact/' -%}
+  {%- assign social = site.social -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "{{ site.url }}/#person",
+      "name": {{ social.name | jsonify }},
+      "alternateName": "JuanVqz",
+      "description": {{ site.description | normalize_whitespace | jsonify }},
+      "url": "{{ site.url }}/",
+      "image": {{ site.avatar | jsonify }},
+      "email": "mailto:{{ social.email }}",
+      "jobTitle": "Senior Ruby on Rails Engineer",
+      "knowsAbout": ["Ruby on Rails", "Rails upgrades", "Ruby", "Multi-tenant architecture", "Background jobs"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Oaxaca",
+        "addressRegion": "Oaxaca",
+        "addressCountry": "MX"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "professional inquiries",
+        "email": {{ social.email | jsonify }},
+        "url": "{{ site.url }}/contact/",
+        "availableLanguage": ["English", "Spanish"]
+      },
+      "sameAs": {{ social.links | jsonify }}
+    }
+  </script>
+{%- endif -%}
+
+<!-- The Markdown version agents can read, written by _plugins/agent-markdown.rb. -->
+{%- if page.layout == 'home' and page.url == '/' -%}
+  <link rel="alternate" type="text/markdown" href="{{ site.url }}/index.md">
+{%- elsif page.layout == 'post' -%}
+  <link rel="alternate" type="text/markdown" href="{{ site.url }}{{ page.url }}index.md">
+{%- endif -%}
