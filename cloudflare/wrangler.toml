@@ -1,0 +1,11 @@
+# Deploy with: npx wrangler deploy --config cloudflare/wrangler.toml
+# Needs the DNS records for both hosts proxied (orange cloud). See docs/plans/agent-readiness.md.
+name = "juanvasquez-markdown"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+routes = [
+  { pattern = "www.juanvasquez.dev/*", zone_name = "juanvasquez.dev" },
+  { pattern = "juanvasquez.dev/*", zone_name = "juanvasquez.dev" },
+]

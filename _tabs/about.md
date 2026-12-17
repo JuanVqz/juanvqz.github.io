@@ -32,5 +32,5 @@ This blog is where I share practical things from day-to-day work: asset pipeline
 debugging, Docker, Git, Rails patterns. The kind of stuff I wish I'd found when I needed it.
 
 **Open to interesting Rails work.** My [resume is here](/cv/), or reach me at
-[hello@juanvasquez.dev](mailto:hello@juanvasquez.dev?subject=Rails%20work&body=Hi%20Juan%2C%0A%0AI%20came%20across%20your%20site%20and%20wanted%20to%20reach%20out%20about%0A%0A),
+[contact@juanvasquez.dev](mailto:contact@juanvasquez.dev?subject=Rails%20work&body=Hi%20Juan%2C%0A%0AI%20came%20across%20your%20site%20and%20wanted%20to%20reach%20out%20about%0A%0A),
 <a href="https://github.com/JuanVqz" target="_blank" rel="noopener">GitHub</a>, <a href="https://linkedin.com/in/juanvqz" target="_blank" rel="noopener">LinkedIn</a> or <a href="https://x.com/juanvqz_" target="_blank" rel="noopener">X</a>.

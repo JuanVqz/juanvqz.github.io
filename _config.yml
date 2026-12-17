@@ -257,6 +257,8 @@ exclude:
   - README.md
   - AGENTS.md
   - tools/
+  - docs/
+  - cloudflare/
 
 jekyll-archives:
   enabled: [categories, tags]

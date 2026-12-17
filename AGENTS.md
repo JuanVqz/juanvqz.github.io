@@ -329,6 +329,19 @@ Name every post image for what it shows, in lowercase kebab-case, before the pos
 as the Cloudinary ID, so it shows in the public URL, and its scan skips paths with spaces. A number
 prefix for order (`01-`) is fine in a working folder; once uploaded, do not rename an image.
 
+## Markdown for agents
+
+`_plugins/agent-markdown.rb` writes, after each build, `/index.md` (the homepage), `/404.md`,
+`/llms.txt` and `/blog/<slug>/index.md` for every published post, from the post's Markdown
+source. They are written after the site so Jekyll never converts them to HTML. `/contact/` and
+`/privacy/` (repo root, out of the sidebar) and the `Person` JSON-LD in
+`_includes/metadata-hook.html` came from the same work.
+
+GitHub Pages cannot answer `Accept: text/markdown` on the HTML URLs. `cloudflare/worker.js` does
+that once the Cloudflare proxy is on; until it is deployed the Markdown files are only reachable
+by their own URLs. Setup, verification and rollback: `docs/plans/agent-readiness.md`. Test the
+Worker with `node --test cloudflare/`.
+
 ## Code Style Guidelines
 
 ### General Conventions
